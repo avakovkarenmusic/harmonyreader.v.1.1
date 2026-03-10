@@ -1,0 +1,1 @@
+// Deprecated in favor of YandexDiskService for better public access support.
